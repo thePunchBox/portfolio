@@ -6,6 +6,7 @@ import Hero from "@/components/Hero";
 import SelectedWorks from "@/components/SelectedWorks";
 import Journal from "@/components/Journal";
 import Explorations from "@/components/Explorations";
+import Education from "@/components/Education";
 import Stats from "@/components/Stats";
 import Footer from "@/components/Footer";
 
@@ -28,10 +29,11 @@ export default function Home() {
           >
             <Navbar />
             <Hero />
+            <Stats />
             <SelectedWorks />
             <Journal />
             <Explorations />
-            <Stats />
+            <Education />
             <Footer />
           </motion.main>
         )}

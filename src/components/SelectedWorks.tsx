@@ -3,10 +3,10 @@ import { ArrowRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const projects = [
-  { slug: "automotive-motion", title: "Automotive Motion", image: "https://picsum.photos/seed/auto/800/600", gradient: "from-violet-500 via-fuchsia-400/60 via-indigo-500/60 to-transparent" },
-  { slug: "urban-architecture", title: "Urban Architecture", image: "https://picsum.photos/seed/urban/800/600", gradient: "from-sky-500 via-blue-400/60 to-transparent" },
-  { slug: "human-perspective", title: "Human Perspective", image: "https://picsum.photos/seed/human/800/600", gradient: "from-emerald-500 via-emerald-300/60 via-teal-500/60 to-transparent" },
-  { slug: "brand-identity", title: "Brand Identity", image: "https://picsum.photos/seed/brand/800/600", gradient: "from-amber-500 via-amber-300/60 via-orange-500/60 to-transparent" },
+  { slug: "sentinel-kids", title: "Sentinel Kids", image: "https://picsum.photos/seed/sentinel/800/600", gradient: "from-violet-500 via-fuchsia-400/60 via-indigo-500/60 to-transparent", scope: ["UX Research", "Multi-App Ecosystem", "Parent/Child Flow Design"] },
+  { slug: "reyard", title: "ReYard", image: "https://picsum.photos/seed/reyard/800/600", gradient: "from-sky-500 via-blue-400/60 to-transparent", scope: ["Brand Strategy", "Digital Marketplace UX", "Hackathon Winner"] },
+  { slug: "imat-pro", title: "IMAT Pro", image: "https://picsum.photos/seed/imat/800/600", gradient: "from-emerald-500 via-emerald-300/60 via-teal-500/60 to-transparent", scope: ["Visual Identity", "EdTech Product Design"] },
+  { slug: "design-systems", title: "Design Systems", image: "https://picsum.photos/seed/systems/800/600", gradient: "from-amber-500 via-amber-300/60 via-orange-500/60 to-transparent", scope: ["Tokenization", "Shopify Theme Dev", "Scalable UI Kits"] },
 ];
 
 export default function SelectedWorks() {
@@ -23,13 +23,13 @@ export default function SelectedWorks() {
           <div>
             <div className="flex items-center gap-4 mb-6">
               <div className="w-8 h-px bg-stroke" />
-              <span className="text-xs text-muted uppercase tracking-[0.3em]">Selected Work</span>
+              <span className="text-xs text-muted uppercase tracking-[0.3em]">Key Case Studies</span>
             </div>
             <h2 className="text-4xl md:text-6xl lg:text-7xl font-medium tracking-tight mb-4">
               Featured <span className="font-display italic">projects</span>
             </h2>
             <p className="text-muted max-w-md text-sm md:text-base">
-              A selection of projects I've worked on, from concept to launch.
+              A selection of projects I've worked on, focusing on end-to-end delivery and scalable design.
             </p>
           </div>
 
@@ -70,13 +70,21 @@ export default function SelectedWorks() {
                 }}
               />
               
-              <div className="absolute inset-0 bg-bg/70 opacity-0 group-hover:opacity-100 backdrop-blur-lg transition-all duration-500 flex items-center justify-center">
-                <div className="relative p-[1px] rounded-full overflow-hidden transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+              <div className="absolute inset-0 bg-bg/70 opacity-0 group-hover:opacity-100 backdrop-blur-lg transition-all duration-500 flex flex-col items-center justify-center p-6 text-center">
+                <div className="relative p-[1px] rounded-full overflow-hidden transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500 mb-6">
                   <div className="absolute inset-0 accent-gradient animate-gradient-shift" />
                   <div className="relative z-10 bg-text-primary text-bg px-6 py-3 rounded-full flex items-center gap-2">
                     <span className="text-sm font-medium">View —</span>
                     <span className="font-display italic text-lg">{project.title}</span>
                   </div>
+                </div>
+                
+                <div className="flex flex-wrap justify-center gap-2 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">
+                  {project.scope.map((tag, idx) => (
+                    <span key={idx} className="text-xs px-3 py-1 rounded-full border border-stroke bg-surface/50 text-text-primary backdrop-blur-sm">
+                      {tag}
+                    </span>
+                  ))}
                 </div>
               </div>
             </motion.div>

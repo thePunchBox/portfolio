@@ -63,7 +63,7 @@ export default function Footer() {
                 key={i}
                 className="text-5xl md:text-7xl lg:text-8xl font-display italic text-text-primary/10 px-4 inline-block"
               >
-                BUILDING THE FUTURE •
+                DESIGN ENGINEER •
               </span>
             ))}
           </div>
@@ -74,14 +74,14 @@ export default function Footer() {
             Have a project in mind? I'm always open to new ideas and collaborations.
           </p>
           <motion.a
-            href="mailto:hello@michaelsmith.com"
+            href="mailto:rafayshakeelbachani@gmail.com"
             whileTap={{ scale: 0.97 }}
             className="inline-flex items-center gap-2 group relative rounded-full text-xs sm:text-sm px-6 py-3 sm:px-8 sm:py-4 bg-bg border-2 border-stroke hover:border-transparent transition-colors duration-300 overflow-hidden"
           >
             <span className="absolute inset-0 accent-gradient opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             <span className="absolute inset-[2px] rounded-full bg-bg opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             <span className="relative z-10 flex items-center gap-2 text-text-primary">
-              hello@michaelsmith.com <ArrowUpRight className="w-4 h-4" />
+              rafayshakeelbachani@gmail.com <ArrowUpRight className="w-4 h-4" />
             </span>
           </motion.a>
         </div>

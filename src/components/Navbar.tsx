@@ -32,7 +32,7 @@ export default function Navbar() {
         <div className="group relative w-9 h-9 rounded-full flex items-center justify-center cursor-pointer transition-transform duration-300 hover:scale-110">
           <div className="absolute inset-0 rounded-full accent-gradient animate-gradient-shift group-hover:[animation-direction:reverse]" />
           <div className="absolute inset-[1px] rounded-full bg-bg flex items-center justify-center">
-            <span className="font-display italic text-[13px] text-text-primary">MS</span>
+            <span className="font-display italic text-[13px] text-text-primary">RS</span>
           </div>
         </div>
 

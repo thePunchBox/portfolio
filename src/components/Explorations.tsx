@@ -7,12 +7,12 @@ import { ArrowUpRight, X } from "lucide-react";
 gsap.registerPlugin(ScrollTrigger);
 
 const explorations = [
-  { id: 1, title: "Celestial Planets", category: "3D Visualization", image: "https://picsum.photos/seed/planet/600/600" },
-  { id: 2, title: "ASCII Art Study", category: "Generative Art", image: "https://picsum.photos/seed/ascii/600/600" },
-  { id: 3, title: "Atmospheric Smoke", category: "Visual Effects", image: "https://picsum.photos/seed/smoke/600/600" },
-  { id: 4, title: "Abstract Cylinder", category: "3D Rendering", image: "https://picsum.photos/seed/cylinder/600/600" },
-  { id: 5, title: "Organic Waves", category: "Motion Design", image: "https://picsum.photos/seed/wave/600/600" },
-  { id: 6, title: "Geometric Cubes", category: "3D Composition", image: "https://picsum.photos/seed/cubes/600/600" },
+  { id: 1, title: "Minimalist UI Kit", category: "Figma Community", image: "https://picsum.photos/seed/ui/600/600" },
+  { id: 2, title: "E-Commerce Components", category: "Design System", image: "https://picsum.photos/seed/ecommerce/600/600" },
+  { id: 3, title: "Dashboard Layouts", category: "Web App", image: "https://picsum.photos/seed/dashboard/600/600" },
+  { id: 4, title: "Mobile App Wireframes", category: "Prototyping", image: "https://picsum.photos/seed/wireframe/600/600" },
+  { id: 5, title: "Typography Scale", category: "Design System", image: "https://picsum.photos/seed/typography/600/600" },
+  { id: 6, title: "Color Palettes", category: "Branding", image: "https://picsum.photos/seed/color/600/600" },
 ];
 
 export default function Explorations() {
@@ -83,22 +83,22 @@ export default function Explorations() {
       >
         <div className="text-center px-4">
           <div className="text-xs text-muted uppercase tracking-[0.3em] mb-6">
-            Explorations
+            Figma Community
           </div>
           <h2 className="text-5xl sm:text-6xl md:text-8xl lg:text-9xl font-medium tracking-tight mb-6">
-            Visual <span className="font-display italic">playground</span>
+            Design <span className="font-display italic">assets</span>
           </h2>
           <p className="text-muted max-w-md mx-auto text-sm md:text-base mb-10">
-            A space for creative experiments, motion studies, and visual explorations.
+            My design assets on the Figma Community are trusted and used by over 1.1k professionals globally.
           </p>
           
           <button className="pointer-events-auto inline-flex items-center gap-2 group relative rounded-full text-sm px-6 py-3 hover:scale-105 transition-transform duration-300 overflow-hidden p-[1px]">
             <span className="absolute inset-0 accent-gradient opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             <div className="relative z-10 bg-bg rounded-full px-6 py-3 flex items-center gap-2">
-              <div className="w-4 h-4 rounded-full bg-[#ea4c89] flex items-center justify-center">
+              <div className="w-4 h-4 rounded-full bg-[#f24e1e] flex items-center justify-center">
                 <div className="w-2 h-2 rounded-full bg-white/50" />
               </div>
-              View on Dribbble <ArrowUpRight className="w-4 h-4" />
+              View on Figma <ArrowUpRight className="w-4 h-4" />
             </div>
           </button>
         </div>

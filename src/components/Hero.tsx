@@ -3,7 +3,7 @@ import Hls from "hls.js";
 import gsap from "gsap";
 import { ArrowUpRight } from "lucide-react";
 
-const roles = ["Creative", "Fullstack", "Founder", "Scholar"];
+const roles = ["UI/UX Designer", "Software Engineer", "Design Engineer", "Creator"];
 
 export default function Hero() {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -66,27 +66,25 @@ export default function Hero() {
 
       <div className="relative z-10 flex flex-col items-center text-center px-4 mt-20">
         <div className="text-xs text-muted uppercase tracking-[0.3em] mb-8 blur-in">
-          COLLECTION '26
+          DESIGN ENGINEER
         </div>
 
         <h1 className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-display italic leading-[0.9] tracking-tight text-text-primary mb-6 name-reveal">
-          Michael Smith
+          Rafay Shakeel
         </h1>
 
         <div className="text-xl md:text-3xl font-medium mb-6 blur-in">
-          A{" "}
-          <span
-            key={roleIndex}
-            className="font-display italic text-text-primary animate-role-fade-in inline-block"
-          >
-            {roles[roleIndex]}
-          </span>{" "}
-          lives in Chicago.
+          UI/UX Designer & Software Engineer — Crafting Scalable Digital Products.
         </div>
 
-        <p className="text-sm md:text-base text-muted max-w-md mb-12 blur-in">
-          Designing seamless digital interactions by focusing on the unique nuances which bring systems to life.
+        <p className="text-sm md:text-base text-muted max-w-2xl mb-8 blur-in">
+          Final-year Software Engineering student bridging the gap between high-fidelity design and production-ready code. Currently designing at Samarix.
         </p>
+
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-stroke bg-surface/50 backdrop-blur-sm mb-12 blur-in">
+          <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
+          <span className="text-sm font-medium">Trusted by 1.1k+ Figma Community Users</span>
+        </div>
 
         <div className="inline-flex flex-col sm:flex-row gap-4 blur-in">
           <button
